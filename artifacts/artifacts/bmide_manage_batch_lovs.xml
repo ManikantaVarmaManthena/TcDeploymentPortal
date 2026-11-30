@@ -12,17 +12,17 @@ bmide_manage_batch_lovs -u=<username> -p=<password> -g=<group> -option=update -f
   <Add>
 <!--The following sub-LOV attachment, enclosed in comments, is there as a sample. You can replace it by your own sub-LOV attachments, for creating cascading LOVs.-->
 
-<TcLOVValueSubLOVAttach conditionName="isTrue" subLOVName="SampleSubLOV" targetLOVName="V7New_Batchlov" targetValue="SampleLOVValue"/>
+<!-- <TcLOVValueSubLOVAttach conditionName="isTrue" subLOVName="SampleSubLOV" targetLOVName="V7New_Batchlov" targetValue="SampleLOVValue"/>
 
-  </Add>
+  </Add> -->
   <Change>
     <TcLOV name="V7New_Batchlov" lovType="ListOfValuesString" usage="Exhaustive" description=""
         isManagedExternally="true">
 <!--The following LOV values, enclosed in comments, are there as a sample. You can replace them by your own LOV values.-->
 
-<TcLOVValue value="11Engine1" description="121" conditionName="isTrue" />
-<TcLOVValue value="22Engine2" description="122" conditionName="isTrue" />
-<TcLOVValue value="33Engine3" description="133" conditionName="isTrue" />
+<TcLOVValue value="Engine1" description="121" conditionName="isTrue" />
+<TcLOVValue value="Engine2" description="122" conditionName="isTrue" />
+<TcLOVValue value="Engine3" description="133" conditionName="isTrue" />
 
     </TcLOV>
   </Change>
