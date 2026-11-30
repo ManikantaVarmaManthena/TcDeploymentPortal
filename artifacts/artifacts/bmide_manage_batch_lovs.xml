@@ -2,12 +2,28 @@
 <TcBusinessData xmlns="http://teamcenter.com/BusinessModel/TcBusinessData" batchXSDVersion="1.0"
     Date="Mon Nov 30 12:06:23 PM 2026"
 >
+<!--This file can be used to update the LOV values and sub-LOV attachments on LOV: V7New_Batchlov. 
+1. Please ensure that the LOV has been deployed to the Teamcenter Server.  
+2. Modify this file by replacing the commented code below with your values. 
+3. Modify the localization files in the lang folder by replacing the commented code with your values. 
+4. Run the command: 
+bmide_manage_batch_lovs -u=<username> -p=<password> -g=<group> -option=update -file=<BMIDE Project Folder>\output\wntx64\Samples\LOVS\V7New_Batchlov\V7New_Batchlov.xml.-->
+
+  <!-- <Add> -->
+<!--The following sub-LOV attachment, enclosed in comments, is there as a sample. You can replace it by your own sub-LOV attachments, for creating cascading LOVs.-->
+
+<!-- <TcLOVValueSubLOVAttach conditionName="isTrue" subLOVName="SampleSubLOV" targetLOVName="V7New_Batchlov" targetValue="SampleLOVValue"/> -->
+
+  </Add>
   <Change>
     <TcLOV name="V7New_Batchlov" lovType="ListOfValuesString" usage="Exhaustive" description=""
         isManagedExternally="true">
-      <TcLOVValue value="Iron" description="121" conditionName="isTrue" />
-      <TcLOVValue value="Bolt" description="122" conditionName="isTrue" />
-      <TcLOVValue value="Metal" description="133" conditionName="isTrue" />
+<!--The following LOV values, enclosed in comments, are there as a sample. You can replace them by your own LOV values.-->
+
+<TcLOVValue value="Iron" description="121" conditionName="isTrue" />
+<TcLOVValue value="Metal" description="122" conditionName="isTrue" />
+<TcLOVValue value="Ore" description="133" conditionName="isTrue" />
+
     </TcLOV>
   </Change>
 </TcBusinessData>
