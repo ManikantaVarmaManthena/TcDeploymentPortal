@@ -20,9 +20,9 @@ bmide_manage_batch_lovs -u=<username> -p=<password> -g=<group> -option=update -f
         isManagedExternally="true">
 <!--The following LOV values, enclosed in comments, are there as a sample. You can replace them by your own LOV values.-->
 
-<TcLOVValue value="Engine1" description="121" conditionName="isTrue" />
-<TcLOVValue value="Engine2" description="122" conditionName="isTrue" />
-<TcLOVValue value="Engine3" description="133" conditionName="isTrue" />
+<TcLOVValue value="11Engine1" description="121" conditionName="isTrue" />
+<TcLOVValue value="22Engine2" description="122" conditionName="isTrue" />
+<TcLOVValue value="33Engine3" description="133" conditionName="isTrue" />
 
     </TcLOV>
   </Change>
