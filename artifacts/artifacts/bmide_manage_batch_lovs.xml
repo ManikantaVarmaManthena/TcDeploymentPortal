@@ -5,9 +5,9 @@
   <Change>
     <TcLOV name="V7New_Batchlov" lovType="ListOfValuesString" usage="Exhaustive" description=""
         isManagedExternally="true">
-      <TcLOVValue value="Engine1" description="121" conditionName="isTrue" />
-      <TcLOVValue value="Engine2" description="122" conditionName="isTrue" />
-      <TcLOVValue value="Engine3" description="133" conditionName="isTrue" />
+      <TcLOVValue value="Iron" description="121" conditionName="isTrue" />
+      <TcLOVValue value="Bolt" description="122" conditionName="isTrue" />
+      <TcLOVValue value="Metal" description="133" conditionName="isTrue" />
     </TcLOV>
   </Change>
 </TcBusinessData>
