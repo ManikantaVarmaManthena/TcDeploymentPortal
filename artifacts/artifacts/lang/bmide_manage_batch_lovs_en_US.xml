@@ -1,22 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TcBusinessData
-    xmlns="http://teamcenter.com/BusinessModel/TcBusinessData"
-    batchXSDVersion="1.0"
-    Date="Mon Nov 30 12:06:23 PM 2026">
+<TcBusinessDataLocalization xmlns="http://teamcenter.com/BusinessModel/TcBusinessDataLocalization"
+    batchXSDVersion="1.0" Date="Mon Nov 30 12:06:25 PM 2026"
+>
+<!--This file can be used to update the LOV Value and Description localizations for LOV: V7New_Batchlov. 
+1. Please ensure that the LOV has been deployed to the Teamcenter Server. 
+2. Modify the LOV data file at <BMIDE Project Folder>\output\wntx64\Samples\LOVS\V7New_Batchlov\V7New_Batchlov.xml by replacing the commented code with your values. 
+3. Modify the localization files in the lang folder by replacing the commented code with your values. 
+4. Run the command: 
+bmide_manage_batch_lovs -u=<username> -p=<password> -g=<group> -option=update -file=<BMIDE Project Folder>\output\wntx64\Samples\LOVS\V7New_Batchlov\V7New_Batchlov.xml.-->
 
-  <Change>
-    <TcLOV
-        name="V7New_Batchlov"
-        lovType="ListOfValuesString"
-        usage="Exhaustive"
-        description=""
-        isManagedExternally="true">
+  <Add>
+<!--The following LOV value localizations, enclosed in comments, are there as a sample. You can replace them by your own LOV value localizations.-->
 
-      <TcLOVValue value="One"  description="121" conditionName="isTrue"/>
-      <TcLOVValue value="Two" description="122" conditionName="isTrue"/>
-      <TcLOVValue value="Three"  description="133" conditionName="isTrue"/>
+<key locale="en_US" id="LOVValue{::}V7New_Batchlov{::}One" status="Approved">One</key>
+<key locale="en_US" id="LOVValue{::}V7New_Batchlov{::}Two" status="Approved">Two</key>
+<key locale="en_US" id="LOVValue{::}V7New_Batchlov{::}Three" status="Approved">Three</key>
 
-    </TcLOV>
-  </Change>
+<!--The following LOV value description localizations, enclosed in comments, are there as a sample. You can replace them by your own LOV value description localizations.-->
 
-</TcBusinessData>
+<key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}One" status="Approved">121</key>
+<key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}Two" status="Approved">122</key>
+<key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}Three" status="Approved">133</key>
+
+  </Add>
+</TcBusinessDataLocalization>
