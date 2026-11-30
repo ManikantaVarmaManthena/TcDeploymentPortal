@@ -13,14 +13,14 @@ bmide_manage_batch_lovs -u=<username> -p=<password> -g=<group> -option=update -f
 <!--The following LOV value localizations, enclosed in comments, are there as a sample. You can replace them by your own LOV value localizations.-->
 
 <key locale="en_US" id="LOVValue{::}V7New_Batchlov{::}Iron" status="Approved">Iron</key>
-<key locale="en_US" id="LOVValue{::}V7New_Batchlov{::}Bolt" status="Approved">Bolt</key>
 <key locale="en_US" id="LOVValue{::}V7New_Batchlov{::}Metal" status="Approved">Metal</key>
+<key locale="en_US" id="LOVValue{::}V7New_Batchlov{::}Ore" status="Approved">Ore</key>
 
 <!--The following LOV value description localizations, enclosed in comments, are there as a sample. You can replace them by your own LOV value description localizations.-->
 
 <key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}Iron" status="Approved">121</key>
-<key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}Bolt" status="Approved">122</key>
-<key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}Metal" status="Approved">133</key>
+<key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}Metal" status="Approved">122</key>
+<key locale="en_US" id="LOVValueDescription{::}V7New_Batchlov{::}Ore" status="Approved">133</key>
 
   </Add>
 </TcBusinessDataLocalization>
