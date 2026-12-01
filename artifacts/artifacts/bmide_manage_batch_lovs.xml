@@ -12,9 +12,9 @@
         description=""
         isManagedExternally="true">
 
-      <TcLOVValue value="One"  description="121" conditionName="isTrue"/>
-      <TcLOVValue value="Two" description="122" conditionName="isTrue"/>
-      <TcLOVValue value="Three"  description="133" conditionName="isTrue"/>
+      <TcLOVValue value="Propeller"  description="121" conditionName="isTrue"/>
+      <TcLOVValue value="BoltA12" description="122" conditionName="isTrue"/>
+      <TcLOVValue value="ScrewsK12"  description="133" conditionName="isTrue"/>
 
     </TcLOV>
   </Change>
